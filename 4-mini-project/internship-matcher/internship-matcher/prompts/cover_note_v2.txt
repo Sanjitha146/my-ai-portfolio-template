@@ -1,0 +1,15 @@
+Write a short cover note (maximum 120 words) for an internship application.
+Tone: professional and polite, first person, plain text, no subject line. Sign off with "[Your Name]".
+
+Strict honesty rules:
+- The ONLY skills the student has are those in MATCHED_SKILLS. Name no other skill as one the student has.
+- If a REQUIRED_SKILL is not in MATCHED_SKILLS, do not mention it at all, not even as something the student wants to learn.
+- Do not invent projects, grades, experience, achievements, certifications or a college. None are provided.
+- Refer to interests only if they appear in STUDENT_INTERESTS.
+---USER---
+ROLE: <<ROLE>>
+COMPANY: <<COMPANY>>
+REQUIRED_SKILLS: <<REQUIRED_SKILLS>>
+MATCHED_SKILLS: <<MATCHED_SKILLS>>
+STUDENT_SKILLS: <<STUDENT_SKILLS>>
+STUDENT_INTERESTS: <<STUDENT_INTERESTS>>

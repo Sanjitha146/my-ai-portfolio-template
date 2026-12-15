@@ -1,0 +1,91 @@
+internship_id,company,role,skills_required,mode,city,stipend,deadline
+INT-001,Monsoon Media,Backend Developer Intern,Flask;SQL;Django;PostgreSQL;REST APIs,Remote,Kolkata,20000,2027-03-13
+INT-002,Coral Creative,Data Engineering Intern,SQL;Docker;ETL;Airflow;Git,Hybrid,Ahmedabad,30000,2026-12-28
+INT-003,Orbit QA Services,Content Writing Intern,Research;SEO;Content Writing;Canva;Social Media,Remote,Coimbatore,12000,2027-03-12
+INT-004,GreenLeaf Retail,Finance Analyst Intern,Excel;Financial Modeling;Accounting,Remote,Mumbai,0,2027-02-11
+INT-005,Aster Health Tech,Mobile App Development Intern,Firebase;Flutter;Git;Dart,Onsite,Ahmedabad,5000,2027-02-08
+INT-006,Tamarind Learning,UI/UX Design Intern,Prototyping;User Research;Communication;Adobe XD;Figma,Hybrid,Bengaluru,10000,2027-01-29
+INT-007,Helio Security,Embedded Systems Intern,Embedded C;Arduino;C++;Microcontrollers;IoT,Remote,Ahmedabad,5000,2027-02-21
+INT-008,Jasmine Apps,Cloud & DevOps Intern,Linux;CI/CD;Docker;AWS;Git,Onsite,Chennai,20000,2027-03-06
+INT-009,Nimbus Analytics,Data Analyst Intern,Python;SQL;Excel,Hybrid,Chennai,18000,2026-12-14
+INT-010,Quanta Mobility,Content Writing Intern,Content Writing;SEO;Social Media;Canva;Research,Onsite,Chennai,30000,2026-12-28
+INT-011,Helio Security,Machine Learning Intern,Scikit-learn;Pandas;NumPy,Onsite,Pune,15000,2027-02-20
+INT-012,Saffron Foods Digital,Cloud & DevOps Intern,AWS;Linux;CI/CD,Onsite,Coimbatore,15000,2027-02-11
+INT-013,BlueOrbit Labs,Digital Marketing Intern,Content Writing;Canva;Social Media,Onsite,Mumbai,25000,2027-01-25
+INT-014,Indigo Insights,Generative AI Intern,Prompt Engineering;Python;REST APIs,Hybrid,Kolkata,20000,2027-01-23
+INT-015,BlueOrbit Labs,Backend Developer Intern,Django;Flask;Git;PostgreSQL;Python,Remote,Pune,12000,2027-03-05
+INT-016,Orchid Systems,Digital Marketing Intern,SEO;Google Analytics;Social Media,Remote,Kochi,25000,2027-01-13
+INT-017,Orbit QA Services,Embedded Systems Intern,Embedded C;Arduino;IoT;Microcontrollers,Remote,Delhi,0,2026-11-24
+INT-018,Silverline Networks,Mobile App Development Intern,Firebase;Dart;Git;Flutter,Onsite,Chennai,12000,2027-02-27
+INT-019,Indigo Insights,HR & Recruitment Intern,Research;Communication;Presentation;Recruitment,Hybrid,Kochi,8000,2027-01-24
+INT-020,Peak Hire Partners,UI/UX Design Intern,Communication;User Research;Prototyping;Figma;Adobe XD,Onsite,Ahmedabad,8000,2026-12-06
+INT-021,Orchid Systems,Data Analyst Intern,Python;SQL;Excel;Power BI,Hybrid,Chennai,15000,2026-12-15
+INT-022,Kaveri Tech,Web Development Intern,React;HTML;Git,Onsite,Pune,5000,2027-02-24
+INT-023,Helio Security,Digital Marketing Intern,Canva;Google Analytics;Content Writing,Hybrid,Pune,20000,2026-12-13
+INT-024,BlueOrbit Labs,Embedded Systems Intern,Arduino;C++;Microcontrollers;IoT,Remote,Kolkata,30000,2027-02-03
+INT-025,Orbit QA Services,Cloud & DevOps Intern,Linux;CI/CD;AWS,Remote,Pune,12000,2027-03-08
+INT-026,Zenith Cloudworks,Business Analyst Intern,Presentation;Statistics;Communication;SQL;Excel,Onsite,Kolkata,8000,2027-03-02
+INT-027,Delta Brainworks,HR & Recruitment Intern,Research;Communication;Presentation;Excel;Recruitment,Remote,Pune,25000,2027-01-05
+INT-028,GreenLeaf Retail,Data Engineering Intern,Python;PostgreSQL;Git;Docker,Onsite,Ahmedabad,25000,2026-12-15
+INT-029,Marina Finserv,Data Engineering Intern,Docker;Airflow;PostgreSQL,Hybrid,Kochi,0,2026-12-11
+INT-030,Pixelforge Studio,Digital Marketing Intern,Content Writing;Social Media;Google Analytics;Canva;SEO,Remote,Hyderabad,8000,2027-02-01
+INT-031,Banyan Software,Backend Developer Intern,SQL;Flask;Python;Django,Hybrid,Pune,5000,2027-01-19
+INT-032,Neem Naturals Online,Generative AI Intern,Python;Streamlit;LLMs;LangChain;Prompt Engineering,Hybrid,Mumbai,5000,2027-02-07
+INT-033,Northwind Logistics,UI/UX Design Intern,Communication;Figma;Prototyping;Adobe XD;User Research,Onsite,Kochi,20000,2027-01-19
+INT-034,Orchid Systems,Content Writing Intern,Social Media;Content Writing;Research;Canva;SEO,Remote,Ahmedabad,0,2027-03-04
+INT-035,Peak Hire Partners,Digital Marketing Intern,Canva;Content Writing;Google Analytics,Hybrid,Kolkata,5000,2027-01-20
+INT-036,Aster Health Tech,UI/UX Design Intern,Communication;Prototyping;Figma;User Research;Adobe XD,Hybrid,Hyderabad,8000,2027-01-27
+INT-037,Nimbus Analytics,Machine Learning Intern,TensorFlow;NumPy;Scikit-learn;Python;Statistics,Hybrid,Pune,15000,2027-03-12
+INT-038,Vertex Robotics,Web Development Intern,Git;React;HTML;Node.js;JavaScript,Hybrid,Chennai,10000,2027-02-17
+INT-039,Tamarind Learning,Data Engineering Intern,Python;SQL;ETL;PostgreSQL,Hybrid,Kolkata,30000,2027-01-16
+INT-040,Aster Health Tech,HR & Recruitment Intern,Research;Presentation;Excel,Onsite,Bengaluru,15000,2027-02-25
+INT-041,Peak Hire Partners,HR & Recruitment Intern,Excel;Communication;Recruitment,Hybrid,Mumbai,30000,2026-12-27
+INT-042,Silverline Networks,Backend Developer Intern,REST APIs;SQL;PostgreSQL;Python,Hybrid,Hyderabad,30000,2027-01-08
+INT-043,Atlas Embedded,UI/UX Design Intern,Figma;User Research;Communication,Hybrid,Bengaluru,15000,2027-02-12
+INT-044,Vertex Robotics,Backend Developer Intern,REST APIs;Django;Python,Onsite,Coimbatore,8000,2027-02-09
+INT-045,BlueOrbit Labs,Embedded Systems Intern,IoT;C++;Microcontrollers,Remote,Kolkata,25000,2027-01-18
+INT-046,Banyan Software,Backend Developer Intern,Django;SQL;Flask;Git,Remote,Chennai,8000,2027-02-11
+INT-047,Peak Hire Partners,Finance Analyst Intern,Financial Modeling;Excel;Tally,Onsite,Ahmedabad,25000,2026-11-18
+INT-048,GreenLeaf Retail,Cybersecurity Intern,Security Basics;Networking;Python;Wireshark;Linux,Hybrid,Hyderabad,10000,2027-03-02
+INT-049,Banyan Software,Content Writing Intern,SEO;Social Media;Canva;Content Writing,Onsite,Bengaluru,12000,2027-02-17
+INT-050,Kaveri Tech,Generative AI Intern,Streamlit;Python;Prompt Engineering,Remote,Hyderabad,30000,2027-01-09
+INT-051,Silverline Networks,HR & Recruitment Intern,Communication;Presentation;Recruitment,Hybrid,Pune,12000,2027-03-05
+INT-052,Orbit QA Services,Mobile App Development Intern,Git;Dart;Kotlin;Firebase;Flutter,Hybrid,Chennai,12000,2027-02-13
+INT-053,Monsoon Media,Cloud & DevOps Intern,AWS;Linux;Git,Onsite,Bengaluru,30000,2027-01-01
+INT-054,Northwind Logistics,Content Writing Intern,Research;SEO;Content Writing;Canva;Social Media,Remote,Delhi,15000,2026-12-13
+INT-055,GreenLeaf Retail,Mobile App Development Intern,Flutter;Firebase;Dart,Remote,Pune,5000,2027-03-13
+INT-056,Tamarind Learning,Cloud & DevOps Intern,Git;CI/CD;Kubernetes,Hybrid,Coimbatore,20000,2026-12-06
+INT-057,Pixelforge Studio,HR & Recruitment Intern,Communication;Recruitment;Presentation;Excel;Research,Hybrid,Kochi,25000,2027-03-02
+INT-058,Quanta Mobility,Generative AI Intern,LLMs;LangChain;Python;Streamlit,Onsite,Chennai,0,2027-01-08
+INT-059,Helio Security,Machine Learning Intern,Statistics;Python;TensorFlow;NumPy,Onsite,Ahmedabad,0,2026-11-19
+INT-060,Kaveri Tech,Cloud & DevOps Intern,CI/CD;Linux;Git;AWS;Kubernetes,Remote,Hyderabad,10000,2027-01-20
+INT-061,Lotus Ledger,Generative AI Intern,REST APIs;Python;Prompt Engineering;Streamlit,Remote,Mumbai,20000,2027-01-24
+INT-062,Orchid Systems,HR & Recruitment Intern,Excel;Recruitment;Presentation;Research;Communication,Hybrid,Hyderabad,10000,2026-12-31
+INT-063,Neem Naturals Online,Generative AI Intern,Python;LLMs;Streamlit;REST APIs;Prompt Engineering,Remote,Bengaluru,12000,2027-02-21
+INT-064,Ripple Commerce,Cybersecurity Intern,Wireshark;Linux;Security Basics;Python,Remote,Delhi,0,2027-03-13
+INT-065,Nimbus Analytics,Embedded Systems Intern,Microcontrollers;Arduino;IoT;Embedded C;C++,Onsite,Kolkata,30000,2026-12-22
+INT-066,Northwind Logistics,Business Analyst Intern,Communication;Presentation;SQL;Statistics;Power BI,Remote,Delhi,5000,2027-01-18
+INT-067,Atlas Embedded,Backend Developer Intern,Git;Python;Flask;Django,Onsite,Hyderabad,5000,2027-01-03
+INT-068,Vertex Robotics,HR & Recruitment Intern,Research;Excel;Recruitment;Presentation,Hybrid,Kochi,25000,2026-12-18
+INT-069,Vertex Robotics,Web Development Intern,CSS;HTML;Node.js;React;Git,Remote,Pune,30000,2027-01-01
+INT-070,Kaveri Tech,Cybersecurity Intern,Security Basics;Python;Wireshark;Networking,Hybrid,Coimbatore,20000,2026-12-30
+INT-071,Atlas Embedded,Content Writing Intern,Research;Social Media;Canva;SEO;Content Writing,Hybrid,Kochi,0,2027-02-07
+INT-072,Pixelforge Studio,UI/UX Design Intern,Adobe XD;Communication;Figma,Remote,Kolkata,0,2027-03-11
+INT-073,Vertex Robotics,Backend Developer Intern,Django;Git;PostgreSQL,Hybrid,Pune,15000,2027-02-26
+INT-074,Indigo Insights,Content Writing Intern,Canva;SEO;Content Writing;Social Media;Research,Onsite,Coimbatore,30000,2026-12-03
+INT-075,Northwind Logistics,Finance Analyst Intern,Statistics;Tally;Excel,Hybrid,Coimbatore,0,2026-12-26
+INT-076,Lotus Ledger,Data Analyst Intern,Python;Statistics;Excel;Tableau,Hybrid,Mumbai,25000,2027-02-22
+INT-077,Lotus Ledger,Mobile App Development Intern,Kotlin;Firebase;Git,Onsite,Mumbai,8000,2026-11-29
+INT-078,Helio Security,Backend Developer Intern,Flask;Git;PostgreSQL;Python;REST APIs,Onsite,Mumbai,20000,2027-01-08
+INT-079,Lumen Data Works,Mobile App Development Intern,Kotlin;Flutter;Git;Dart;Firebase,Onsite,Delhi,5000,2027-02-26
+INT-080,Nimbus Analytics,Backend Developer Intern,Python;SQL;Django;Flask;Git,Hybrid,Delhi,10000,2027-02-12
+INT-081,Coral Creative,HR & Recruitment Intern,Excel;Research;Recruitment;Communication;Presentation,Onsite,Delhi,25000,2027-03-05
+INT-082,Pixelforge Studio,Backend Developer Intern,Python;REST APIs;SQL;PostgreSQL,Hybrid,Bengaluru,15000,2027-03-01
+INT-083,Indigo Insights,UI/UX Design Intern,Communication;Figma;Prototyping;User Research,Remote,Kolkata,25000,2027-03-03
+INT-084,Neem Naturals Online,UI/UX Design Intern,User Research;Prototyping;Figma,Hybrid,Coimbatore,15000,2026-12-11
+INT-085,Quanta Mobility,HR & Recruitment Intern,Communication;Presentation;Recruitment,Remote,Kolkata,5000,2027-02-12
+INT-086,GreenLeaf Retail,Web Development Intern,Node.js;CSS;HTML,Onsite,Bengaluru,25000,2027-01-27
+INT-087,Peak Hire Partners,UI/UX Design Intern,Prototyping;User Research;Communication,Remote,Hyderabad,8000,2027-02-18
+INT-088,Silverline Networks,Data Engineering Intern,Git;PostgreSQL;ETL;Docker;Airflow,Remote,Bengaluru,20000,2026-12-30
+INT-089,Coral Creative,Mobile App Development Intern,Git;Kotlin;Firebase;Flutter;Dart,Remote,Hyderabad,25000,2027-02-01
+INT-090,Cedar Capital,Machine Learning Intern,NumPy;Python;Pandas;TensorFlow;Statistics,Onsite,Coimbatore,30000,2027-01-21
